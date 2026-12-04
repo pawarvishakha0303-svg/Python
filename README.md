@@ -25,7 +25,8 @@ Hi 👋, I'm Vishakha Pawar
 3. Data Cleaning and ML Application
 4. Python Food Ordering System
 5. House Price Prediction
-6. Salary Prediction
+6. Car Price Prediction
+7. Salary Prediction
 
 🎯 Career Interests
 
