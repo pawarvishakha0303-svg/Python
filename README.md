@@ -1,9 +1,9 @@
 
 Hi 👋, I'm Vishakha Pawar
 
- Python Developer | AI/ML | Data Science
+ Python Developer | AI/ML | Data Science | Data Analayst
 
-🎓 B.Sc. Computer Science Graduate (2026)
+🎓 B.Sc. Computer Science Graduate (2026) 
 
 💻 Interested in Python Development, Artificial Intelligence, Machine Learning and Data Science.
 
