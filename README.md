@@ -11,7 +11,7 @@ Hi 👋, I'm Vishakha Pawar
 
 🛠️ Technical Skills
 
-- **Programming:** Python, Java, SQL
+- **Programming:** Python, Java, SQL ,C ,C++, HTMl
 - **Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn
 - **Machine Learning:** Scikit-learn, Regression, Classification
 - **AI & Computer Vision:** Deep Learning, CNN, YOLO
